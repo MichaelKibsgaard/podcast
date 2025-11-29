@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 280 30% 96%; /* #F7EFFA - Light purple tint */
+    --foreground: 260 50% 15%; /* #231645 - Deep purple/navy */
+
+    --card: 0 0% 100%;
+    --card-foreground: 260 50% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 260 50% 15%;
+
+    --primary: 261 100% 64%; /* #744aff - Brand Purple */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 260 20% 90%;
+    --secondary-foreground: 260 50% 15%;
+
+    --muted: 260 10% 90%;
+    --muted-foreground: 260 10% 40%;
+
+    --accent: 261 100% 95%;
+    --accent-foreground: 261 100% 64%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 260 20% 90%;
+    --input: 260 20% 90%;
+    --ring: 261 100% 64%;
+
+    --radius: 1rem;
+  }
+
+  .dark {
+    --background: 255 100% 4%; /* #030014 - Deepest space blue/black */
+    --foreground: 210 40% 98%;
+
+    --card: 255 50% 5%; /* Slightly lighter than bg */
+    --card-foreground: 210 40% 98%;
+
+    --popover: 255 50% 5%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 261 100% 64%; /* #744aff */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 255 30% 10%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 255 30% 10%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 255 30% 15%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 255 30% 10%;
+    --input: 255 30% 10%;
+    --ring: 261 100% 64%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground transition-colors duration-300;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/70 dark:bg-[#030014C7]/80 backdrop-blur-md border border-white/20 dark:border-white/10;
+  }
+  
+  .glass-card {
+    @apply bg-white dark:bg-white/5 border border-black/5 dark:border-white/10 backdrop-blur-sm shadow-lg rounded-2xl;
+  }
+}
